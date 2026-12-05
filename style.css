@@ -7,8 +7,8 @@
   --rose: #FAF0EE;
   --verde-musgo: #1E4620;
   --verde-oliva: #4A7C2C;
-  --terracota: #C84B31;
-  --terracota-escuro: #A93C25;
+  --terracota: #8E5BA6; /* destaque: lilás (nome mantido por compatibilidade) */
+  --terracota-escuro: #6E3F86;
   --amarelo: #FFD97A;
   --texto: #222222;
   --texto-suave: #555555;
@@ -17,7 +17,7 @@
   --radius: 16px;
   --pill: 9999px;
   --sombra: 0 10px 30px rgba(30, 70, 32, 0.08);
-  --sombra-forte: 0 14px 34px rgba(200, 75, 49, 0.28);
+  --sombra-forte: 0 14px 34px rgba(142, 91, 166, 0.28);
 
   --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
@@ -289,7 +289,7 @@ h3 { font-size: 1.3rem; }
   position: absolute;
   top: 26px; left: 12%; right: 12%;
   height: 2px;
-  background: #EBC8BF;
+  background: #E3D0EA;
 }
 .step { text-align: center; position: relative; }
 .step-num {
